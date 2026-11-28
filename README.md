@@ -17,7 +17,7 @@ The native Swift app queries your devices directly, so you do not need to open L
 Open **[the latest release](https://github.com/Numixo/Logibat/releases/latest)** and download **Logibat-1.0.1-macOS-AppleSilicon.zip**.
 
 - **Requires:** macOS 13 Ventura or later and an Apple silicon Mac (M-series chip).
-- **Download:** under 50 KB compressed; the app is approximately 176 KB. Sizes may change between builds.
+- **Download:** about 580 KB compressed; the app is approximately 720 KB. Sizes may change between builds.
 - **Memory:** approximately 18 MB in one local idle measurement; usage varies by Mac and system state.
 - **Release status:** an initial community release, locally signed and **not notarized by Apple**.
 
