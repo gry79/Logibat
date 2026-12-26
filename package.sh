@@ -9,7 +9,7 @@ case "$APP_ARCH" in
     x86_64) LABEL=Intel ;;
     *) echo "Unsupported architecture: $APP_ARCH" >&2; exit 1 ;;
 esac
-VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Info.plist)"
+VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Logibat.app/Contents/Info.plist)"
 ARCHIVE="Logibat-$VERSION-macOS-$LABEL.zip"
 codesign --verify --strict Logibat.app
 plutil -lint Logibat.app/Contents/Info.plist
