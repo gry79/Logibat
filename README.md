@@ -117,6 +117,19 @@ To create the downloadable ZIP and checksum file:
 ./package.sh
 ```
 
+Both scripts take the app version from `Info.plist`. Set `VERSION` to override it for one build, for example `VERSION=1.0.2 ./package.sh`.
+
+## Publish a release
+
+Push a `v*` tag to build the Apple silicon ZIP and publish it with `SHA256SUMS.txt` as a GitHub Release:
+
+```sh
+git tag v1.0.2
+git push origin v1.0.2
+```
+
+You can also run the **Release** workflow by hand from the **Actions** tab and enter the tag. The tag without its leading `v` becomes the app version. Published builds are ad-hoc signed and not notarized.
+
 To inspect live device discovery from Terminal:
 
 ```sh
