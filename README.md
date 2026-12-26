@@ -8,13 +8,13 @@ Logibat is a **free, open-source Logitech MX battery monitor for Mac**. It shows
 
 The native Swift app queries your devices directly, so you do not need to open Logi Options+ to check the battery level. No subscription, account, telemetry, or runtime dependencies.
 
-**[Download Logibat for Mac](https://github.com/Numixo/Logibat/releases/latest)** · [Tested devices](#tested-logitech-mx-devices-and-connections) · [Frequently asked questions](#frequently-asked-questions)
+**[Download Logibat for Mac](https://github.com/gry79/Logibat/releases/latest)** · [Tested devices](#tested-logitech-mx-devices-and-connections) · [Frequently asked questions](#frequently-asked-questions)
 
 <a id="download"></a>
 
 ## Download Logibat for Mac
 
-Open **[the latest release](https://github.com/Numixo/Logibat/releases/latest)** and download **Logibat-1.0.1-macOS-AppleSilicon.zip**.
+Open **[the latest release](https://github.com/gry79/Logibat/releases/latest)** and download **Logibat-1.0.1-macOS-AppleSilicon.zip**.
 
 - **Requires:** macOS 13 Ventura or later and an Apple silicon Mac (M-series chip).
 - **Download:** about 580 KB compressed; the app is approximately 720 KB. Sizes may change between builds.
@@ -116,6 +116,19 @@ To create the downloadable ZIP and checksum file:
 ```sh
 ./package.sh
 ```
+
+Both scripts take the app version from `Info.plist`. Set `VERSION` to override it for one build, for example `VERSION=1.0.2 ./package.sh`.
+
+## Publish a release
+
+Push a `v*` tag to build the Apple silicon ZIP and publish it with `SHA256SUMS.txt` as a GitHub Release:
+
+```sh
+git tag v1.0.2
+git push origin v1.0.2
+```
+
+You can also run the **Release** workflow by hand from the **Actions** tab and enter the tag. The tag without its leading `v` becomes the app version. Published builds are ad-hoc signed and not notarized.
 
 To inspect live device discovery from Terminal:
 
