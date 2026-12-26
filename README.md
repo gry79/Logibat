@@ -8,13 +8,13 @@ Logibat is a **free, open-source Logitech MX battery monitor for Mac**. It shows
 
 The native Swift app queries your devices directly, so you do not need to open Logi Options+ to check the battery level. No subscription, account, telemetry, or runtime dependencies.
 
-**[Download Logibat for Mac](https://github.com/Numixo/Logibat/releases/latest)** · [Tested devices](#tested-logitech-mx-devices-and-connections) · [Frequently asked questions](#frequently-asked-questions)
+**[Download Logibat for Mac](https://github.com/gry79/Logibat/releases/latest)** · [Tested devices](#tested-logitech-mx-devices-and-connections) · [Frequently asked questions](#frequently-asked-questions)
 
 <a id="download"></a>
 
 ## Download Logibat for Mac
 
-Open **[the latest release](https://github.com/Numixo/Logibat/releases/latest)** and download **Logibat-1.0.1-macOS-AppleSilicon.zip**.
+Open **[the latest release](https://github.com/gry79/Logibat/releases/latest)** and download **Logibat-1.0.1-macOS-AppleSilicon.zip**.
 
 - **Requires:** macOS 13 Ventura or later and an Apple silicon Mac (M-series chip).
 - **Download:** about 580 KB compressed; the app is approximately 720 KB. Sizes may change between builds.
